@@ -1,0 +1,15 @@
+{
+  "name": "n8n-client-onboarding-documents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sends the welcome pack, checks returned documents, files them in SharePoint and chases what is missing.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "luxon": "^3.7.2"
+  }
+}
